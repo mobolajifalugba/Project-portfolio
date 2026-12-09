@@ -1,0 +1,386 @@
+
+Prompt for Replit
+
+Build an Enterprise-Level AI Engineer Portfolio Website
+I want you to build a modern, premium personal portfolio website for me.
+This should not look like a typical developer portfolio.
+The design should resemble the quality of companies like OpenAI, Vercel, Stripe, Anthropic, Linear and Notion.
+The website should position me as an experienced:
+Senior AI Engineer
+MLOps Engineer
+Data Scientist
+AI Solutions Architect
+The overall feel should be clean, modern, highly interactive, responsive, and premium.
+Use React + TypeScript + Tailwind CSS.
+Animations should be subtle and smooth using Framer Motion.
+Use glassmorphism where appropriate.
+The site should achieve a Lighthouse score above 95.
+SEO optimized.
+Dark mode by default with optional light mode.
+Use a black, white and blue accent color palette.
+
+Navigation
+Home
+About
+Projects
+Skills
+Experience
+Certifications
+Contact
+
+Hero Section
+Large professional hero.
+Headline:
+Hi, I'm Mobolaji Falugba
+Subheading:
+Senior AI Engineer building intelligent software, AI agents, enterprise automation systems and production-ready machine learning solutions.
+Buttons
+View Projects
+Download Resume
+Contact Me
+Background should contain animated AI-inspired particles or flowing neural-network style connections.
+
+About Me
+Write a compelling professional bio highlighting:
+Over  years building AI solutions.
+Specialized in:
+Generative AI
+Large Language Models
+Machine Learning
+AI Agents
+MLOps
+FastAPI
+Cloud AI
+Business Intelligence
+Enterprise AI Automation
+Mention experience building:
+LLM Applications
+AI Chatbots
+AI Assistants
+RAG Systems
+Predictive Analytics
+AI Dashboards
+Workflow Automation
+Azure AI Foundry
+Vertex AI
+Flowise
+n8n
+LangChain
+Docker
+FastAPI
+Python
+
+Skills Section
+Create animated categorized skill cards.
+Categories:
+AI Engineering
+Python
+LangChain
+LlamaIndex
+Flowise
+OpenAI
+Gemini
+Azure AI Foundry
+Prompt Engineering
+RAG
+AI Agents
+MCP
+Copilot Studio
+
+Machine Learning
+Scikit-learn
+TensorFlow
+PyTorch
+Feature Engineering
+Model Deployment
+K-Means
+Logistic Regression
+Classification
+Regression
+Model Evaluation
+
+MLOps
+Docker
+FastAPI
+GitHub Actions
+CI/CD
+Azure ML
+Vertex AI
+REST APIs
+Cloud Deployment
+
+Data
+SQL
+Power BI
+Tableau
+Pandas
+NumPy
+PostgreSQL
+MongoDB
+BigQuery
+
+Featured Projects
+Every project should have:
+Large thumbnail
+Tech stack badges
+Problem
+Solution
+Business Impact
+GitHub button
+Live Demo button (if available)
+Animated project cards.
+
+Project 1
+AI-Powered HR Intel
+Category:
+Enterprise AI Analytics Platform
+Overview:
+HRIntel is an enterprise-grade HR analytics platform that transforms raw employee CSV and Excel data into actionable workforce intelligence.
+The application automatically generates executive dashboards, predictive attrition insights, KPI tracking, workforce trends, and AI-style business recommendations directly in the browser without relying on external APIs.
+It empowers HR leaders to make faster, data-driven workforce decisions while protecting sensitive employee data through client-side processing.
+Business Value:
+• Automated workforce analytics
+• Predictive attrition insights
+• Executive KPI dashboards
+• AI-generated recommendations
+• Zero external API dependency
+Tech Stack:
+React
+TypeScript
+Machine Learning
+Power BI principles
+CSV Processing
+GitHub
+https://github.com/mobolajifalugba/Human-Resource-Insight
+Live Demo
+https://crystalbankhrintel.replit.app
+Project screenshot: 
+https://raw.githubusercontent.com/mobolajifalugba/Crystal-Bank-HR-Intel/main/Screenshot%20%28811%29.png
+
+
+
+Project 2
+AI Customer Assistant
+Category
+Conversational AI
+Overview
+Designed and deployed an AI-powered customer support assistant using Flowise that delivers intelligent, context-aware conversations for businesses.
+The assistant leverages LLM orchestration, conversational memory, FAQ retrieval, and product knowledge to answer customer inquiries, maintain context across interactions, enforce business rules and guardrails, and provide accurate responses grounded in company-specific information.
+Business Value
+• Reduced repetitive customer support requests
+• Consistent customer responses
+• Context-aware conversations
+• Retrieval-based question answering
+• Enterprise-ready conversational AI
+Tech Stack
+Flowise
+LLM
+Conversational Memory
+Knowledge Base
+Prompt Engineering
+Agentic AI
+GitHub button should say:
+Launch AI Assistant
+Link:
+https://cloud.flowiseai.com/chatbot/74b918c9-58b1-43ec-acdc-bae11fd8ec22
+Project screenshot: 
+https://raw.githubusercontent.com/mobolajifalugba/brimy-essential-customer-support-agent/main/Screenshot%20%28798%29.png
+
+Project 3
+AI Bank Marketing Email Automation
+Category
+AI Automation
+Overview
+Designed and deployed an AI-powered customer marketing automation workflow using n8n that combines machine learning, intelligent orchestration, and Generative AI to personalize bank marketing campaigns at scale.
+The workflow automatically ingests customer data, performs behavioral segmentation using K-Means clustering, classifies customers into meaningful marketing groups, generates personalized campaign content with a Large Language Model, and delivers customized emails through Gmail.
+This end-to-end AI pipeline demonstrates how traditional machine learning and modern LLM-powered automation can be integrated into a production-ready marketing solution.
+Business Value
+• Reduced manual campaign creation by over 85%
+• Improved marketing targeting efficiency
+• Automated customer segmentation
+• Personalized AI-generated marketing content
+• End-to-end AI workflow automation
+Tech Stack
+n8n
+Python
+K-Means
+LLM
+CSV Processing
+Gmail
+GitHub
+https://github.com/mobolajifalugba/N8N-Automation-kmeans-api
+Project screenshot: 
+https://raw.githubusercontent.com/mobolajifalugba/N8N-Automation-kmeans-api/main/Screenshot%20(796).png
+
+Project 4
+Heart Disease Prediction using Machine Learning
+Category
+Healthcare AI
+Overview
+Developed a supervised machine learning solution that predicts the likelihood of heart disease using Logistic Regression trained on clinical patient data. The solution analyzes health indicators such as age, blood pressure, cholesterol, maximum heart rate, and ECG results to generate risk predictions that can support healthcare professionals in early diagnosis and clinical decision-making.
+Business Value
+• Supports early disease detection
+• Enables data-driven clinical decisions
+• Demonstrates interpretable healthcare AI
+• Achieved strong predictive performance using supervised learning
+Tech Stack
+Python
+Scikit-learn
+Pandas
+NumPy
+Logistic Regression
+GitHub
+https://github.com/mobolajifalugba/Heart-Disease-Predictions-using-Supervised-Machine-Learning
+Project screenshots: 
+https://raw.githubusercontent.com/mobolajifalugba/Heart-Disease-Predictions-using-Supervised-Machine-Learning/main/Screenshot%20%28807%29.png
+https://raw.githubusercontent.com/mobolajifalugba/Heart-Disease-Predictions-using-Supervised-Machine-Learning/main/Screenshot%20%28808%29.png
+https://raw.githubusercontent.com/mobolajifalugba/Heart-Disease-Predictions-using-Supervised-Machine-Learning/main/Screenshot%20%28809%29.png
+https://raw.githubusercontent.com/mobolajifalugba/Heart-Disease-Predictions-using-Supervised-Machine-Learning/main/Screenshot%20%28810%29.png
+
+Project 5
+Customer Churn Prediction
+Category
+Predictive Analytics
+Overview
+Built a supervised machine learning solution that predicts customer churn by analyzing historical customer behavior and engagement patterns. The model identifies customers at high risk of leaving, enabling organizations to implement targeted retention strategies and improve long-term customer loyalty.
+Business Value
+• Early churn identification
+• Improved customer retention strategies
+• Reduced customer acquisition costs
+• Data-driven decision making
+Tech Stack
+Python
+Scikit-learn
+Pandas
+Classification
+GitHub
+https://github.com/mobolajifalugba/Customer-churn-prediction-using-Supervised-machine-learning
+Project screenshots: https://raw.githubusercontent.com/mobolajifalugba/Customer-churn-prediction-using-Supervised-machine-learning/main/Screenshot%20%28804%29.png
+https://raw.githubusercontent.com/mobolajifalugba/Customer-churn-prediction-using-Supervised-machine-learning/main/Screenshot%20%28805%29.png
+https://raw.githubusercontent.com/mobolajifalugba/Customer-churn-prediction-using-Supervised-machine-learning/main/Screenshot%20%28806%29.png
+
+
+Project 6
+Flight Delay Prediction
+Category
+Predictive AI
+Overview
+Developed a supervised machine learning model that predicts flight delays using historical aviation and operational data. The solution analyzes patterns influencing delays to help airlines improve scheduling efficiency, optimize resource allocation, and enhance passenger experience through proactive planning.
+Business Value
+• Improved operational planning
+• Enhanced scheduling efficiency
+• Better passenger experience
+• Predictive operational intelligence
+Tech Stack
+Python
+Machine Learning
+Scikit-learn
+Pandas
+GitHub
+https://github.com/mobolajifalugba/Flight-delay-Prediction-using-supervised-machine-learning
+Project Screenshots: https://raw.githubusercontent.com/mobolajifalugba/Flight-delay-Prediction-using-supervised-machine-learning/main/Screenshot%20%28799%29.png
+https://raw.githubusercontent.com/mobolajifalugba/Flight-delay-Prediction-using-supervised-machine-learning/main/Screenshot%20%28800%29.png
+https://raw.githubusercontent.com/mobolajifalugba/Flight-delay-Prediction-using-supervised-machine-learning/main/Screenshot%20%28801%29.png
+https://raw.githubusercontent.com/mobolajifalugba/Flight-delay-Prediction-using-supervised-machine-learning/main/Screenshot%20%28803%29.png
+
+
+
+
+Project 7
+Bank Fraud Detection using SQL
+Category
+Fraud Analytics
+Overview
+Designed a SQL-based fraud detection solution that analyzes transactional banking data to identify suspicious financial activities. By applying advanced SQL queries, anomaly detection techniques, and transaction monitoring logic, the system uncovers potential fraudulent behavior, enabling financial institutions to strengthen security, reduce financial losses, and protect customer assets.
+Business Value
+• Faster fraud detection
+• Improved financial security
+• Enhanced transaction monitoring
+• Data-driven fraud investigation
+Tech Stack
+SQL
+PostgreSQL
+Analytics
+GitHub
+https://github.com/mobolajifalugba/Bank-fraud-detection-using-SQL
+Project Screenshots:
+https://raw.githubusercontent.com/mobolajifalugba/Bank-fraud-detection-using-SQL/main/Screenshot%20%28815%29.png
+https://raw.githubusercontent.com/mobolajifalugba/Bank-fraud-detection-using-SQL/main/Screenshot%20%28816%29.png
+
+Project 8
+Retail Store Return Analytics
+Category
+Business Intelligence
+Overview
+Built an interactive Tableau analytics solution to explore customer return behavior, product performance, and operational trends. The dashboard uncovers the root causes of product returns, helping retail businesses optimize inventory planning, improve customer satisfaction, and increase profitability through data-driven insights.
+Business Value
+• Reduced product returns
+• Improved inventory management
+• Better customer insights
+• Executive decision support
+Tech Stack
+Tableau
+SQL
+Analytics
+GitHub
+https://github.com/mobolajifalugba/Retail-Store-Return-Analysis-with-Tableau
+Project Screenshots:
+https://raw.githubusercontent.com/mobolajifalugba/Retail-Store-Return-Analysis-with-Tableau/main/Delur%20Return%20Dashboard.png
+
+
+Project 9
+Web Scraping & Data Engineering Pipeline
+Category
+Data Engineering
+Overview
+Developed an automated web scraping and data engineering pipeline that extracts product information, images, pricing, and metadata from an online retail platform. The workflow cleans, structures, and exports the data into CSV/Excel formats while generating visual summaries for downstream analytics and reporting.
+Business Value
+• Automated data collection
+• Reduced manual effort
+• Structured analytics-ready datasets
+• Accelerated business reporting
+Tech Stack
+Python
+BeautifulSoup
+Pandas
+CSV
+Data Engineering
+GitHub
+https://github.com/mobolajifalugba/WebScraping-Veyfeed
+Project Screenshots: https://raw.githubusercontent.com/mobolajifalugba/WebScraping-Veyfeed/main/Screenshot%20%28814%29.png
+https://raw.githubusercontent.com/mobolajifalugba/WebScraping-Veyfeed/main/Screenshot%20%28813%29.png
+https://raw.githubusercontent.com/mobolajifalugba/WebScraping-Veyfeed/main/Screenshot%20%28812%29.png
+
+Experience Timeline
+Create an animated timeline showcasing:
+10Alytics
+MLOps / Data Scientist
+SimplifiedUX
+AI Engineer / Data Scientist
+Ziti Group
+Senior AI Engineer
+Brimy AI Labs
+Founder
+
+Contact
+Modern contact form.
+Buttons for:
+LinkedIn: www.linkedin.com/in/mobolaji-falugba
+GitHub: https://github.com/mobolajifalugba 
+Email: Akannifalugba@gmail.com
+Resume
+
+Additional Features
+Add a GitHub contributions/activity section using the GitHub API.
+Include a "Featured Technologies" carousel with animated icons.
+Add a testimonials section (structure it so testimonials can be added later).
+Create a blog section placeholder for future AI articles.
+Add a downloadable résumé button.
+Implement smooth page transitions and subtle micro-interactions throughout.
+Ensure every project card links to the correct GitHub repository or live demo.
+Make the portfolio fully responsive and optimized for desktop, tablet, and mobile.
+
+The HRintel, N8N Automation and AI chat assistants projects should take the spotlights, the sql project should be at the bottom.
+Find a sleek way to display the project screenshots which are snapshots of eachproject workflow.
+The final result should feel like the personal website of a senior AI engineer who builds production AI systems, not a simple portfolio of notebooks.
+

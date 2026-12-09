@@ -1,0 +1,24 @@
+Good job but lets make some adjustments. 
+The light mode should be the default theme
+Make the contact form actually send emails to my personal email : Akannifalugba@gmail.com
+
+Remove the ‘Founder @ Brimy AI Labs’ thats under my name in the About section
+
+In the experience section instead of Founder & Principal AI Architect just use Founder. The correct date is 2026 - Present. Then for the ziti group the correct date is 2025 to present. For simplifiedIQ(change simplifiedux to simplifiedIQ)  the date is 2020-2022. For 10Alytics, its 2023-2025. Rearrange them in the correct order
+
+For Certifications, delete whats currently there, these are the correct certifications:
+LangChain Essentials (AI Engineering), LangChain Academy
+Full Stack Data Science certification, 10Alytics Canada
+SQL for Database management, Udemy
+Google Data Analytics Professional Certificate, Google
+Business Analysis Industry Training, Brainnest Germany
+
+For client endorsements these are the correct establishments i worked with and you dont have to use any specific staff name, just the organization name is okay. Covenant Community Group CCG. I did Data Analytics and Customer segmentation using unspervised ml.
+Shelf Drilling: Served as a key AI Engineer trainer during the company staff upskilling in AI tools and ethics and staffs were really impressed. 
+Sterling Bank Nigeria: Served as a key AI Engineer facilitator during  a workshop where staffs learnt to go from ideas to prototype leveraging tools like Replit, Manus AI. Feel free to reword the endorsement around these concepts for each organization.
+
+In the skill section instead of saying technical arsenal use technical expertise
+
+Generate modern attractive thumbnails for the projects  that match project theme. Dont use the project screenshots as the thumbnails except for the 3 projects that are taking the spotlights(ai powered hr intel, ai customer assistant, ai bank marketing email automation).The thumbnails should also be clickable which should take the visitor to a more detailed overview of the projecs. Its on this page that the project screenshot for each projects can now be displayed. But for the 3 projects taking the spotlights do not change the current thumbnails, they are okay just as they are. Just make it clickable so it takes visitors to a more detailed overview section of the projects
+
+I also attached my resume in pdf format so you can input it and make it downloadable
